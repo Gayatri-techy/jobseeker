@@ -1,0 +1,256 @@
+/* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #8b6552;
+  line-height: 1.6;
+  padding: 20px;
+  overflow-x: hidden;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #3e2a1d; /* Dark brown heading */
+  font-size: 2.8rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* Container Styling */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  border-radius: 15px;
+}
+
+/* Input Fields Styling */
+.inputs {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 16px;
+  font-size: 16px;
+  border: 2px solid #c2a17d; 
+  background-color: #f9f0e1; 
+  color: #3e2a1d;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  transition: background-color 0.3s ease, border-color 0.3s ease; /* Added transition */
+}
+
+input[type="text"]:focus {
+  border-color: #9c7c53; /* Darker brown when focused */
+  background-color: #fff8e1; /* Lighter beige when focused */
+  outline: none;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Glow effect on focus */
+}
+
+input[type="text"]:hover {
+  border-color: #9c7c53; /* Darker brown border on hover */
+  background-color: #fff8e1; /* Ensures consistent hover color */
+}
+
+/* Button Styling */
+button {
+  padding: 14px 28px;
+  font-size: 18px;
+  background-color: #c2a17d; /* Warm tan brown */
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+button:hover {
+  background-color: #9c7c53; 
+  transform: translateY(-3px); /* Slight lift effect */
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1); /* Add shadow on hover */
+}
+
+button:disabled {
+  background-color: #d1b49c; /* Muted beige for disabled button */
+  cursor: not-allowed;
+}
+
+button i {
+  margin-right: 12px;
+}
+
+/* Job List Styling */
+#jobs {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 30px;
+  padding: 20px;
+}
+
+.job {
+  padding: 20px;
+  background-color: #fff9f1; /* Light brownish creamy background */
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.job h3 {
+  margin-bottom: 15px;
+  color: #3e2a1d; /* Dark brown for title */
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: capitalize;
+}
+
+.job p {
+  font-size: 16px;
+  color: #7f5f3b; /* Brownish color for description */
+  margin-bottom: 15px;
+}
+
+.job small {
+  font-size: 14px;
+  color: #9c7c53; /* Lighter brown for small text */
+}
+
+.job button {
+  background-color: #c2a17d; /* Warm tan brown */
+  border-radius: 8px;
+  color: white;
+  padding: 12px 25px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  font-size: 14px;
+}
+
+.job button.saved {
+  background-color: #6a462d; /* Darker brown for saved button */
+}
+
+.job button:hover {
+  background-color: #9c7c53; /* Dark brown on hover */
+  transform: translateY(-3px); /* Lift effect */
+}
+
+.job button.saved:hover {
+  background-color: #5c3a24; /* Darker brown for saved button on hover */
+}
+
+/* Saved Jobs Styling */
+#savedJobs {
+  display: none;
+  margin-top: 40px;
+}
+
+#savedJobs h2 {
+  margin-bottom: 30px;
+  color:rgb(255, 234, 207);
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+.savedJobsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.job .deleteBtn {
+  background-color: #b94b4b; /* Soft red-brown for delete button */
+  border-radius: 12px;
+  padding: 12px 25px;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.job .deleteBtn:hover {
+  background-color: #9e4039; /* Darker red-brown for delete hover */
+  transform: translateY(-3px); /* Lift effect on hover */
+}
+
+/* Load More Button */
+#loadMore {
+  display: block;
+  margin: 25px auto;
+  background-color: #c2a17d;
+  color: white;
+  padding: 14px 28px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 18px;
+  text-align: center;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+#loadMore:hover {
+  background-color: #9c7c53;
+  transform: translateY(-3px); /* Lift effect */
+}
+
+/* View Saved Button */
+#viewSaved {
+  margin-top: 30px;
+  display: block;
+  margin: 30px auto;
+  background-color:#6a462d; /* Rich dark brown */
+  color: white;
+  padding: 14px 28px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 18px;
+  text-align: center;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+#viewSaved:hover {
+  background-color: #9c7c53;
+  transform: translateY(-3px); /* Lift effect */
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+  .inputs {
+    flex-direction: column;
+  }
+
+  .inputs input {
+    width: 100%;
+  }
+
+  .job h3 {
+    font-size: 20px; /* Reduce job title size on small screens */
+  }
+
+  .job p {
+    font-size: 14px; /* Adjust description font size */
+  }
+
+  .job button {
+    font-size: 12px; /* Adjust button size on smaller screens */
+  }
+   #jobs {
+    flex-direction: column; /* Ensure column layout on smaller screens */
+  }
+  .job {
+    width: 100%;  /* Make each job card take full width on mobile */
+    margin-bottom: 15px; /* Space between cards */
+  }
+}

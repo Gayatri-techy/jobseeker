@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Job Seeker</title>
+  </head>
+  <body>
+    <section>
+      <p
+        style="
+          font-size: 40px;
+          text-align: center;
+          margin-bottom: 30px;
+          color: rgb(255, 234, 207);
+          text-shadow: 0.2px 0.5px;
+          font-weight: bold;
+        "
+      >
+        Career Seeker
+      </p>
+      <div class="container">
+        <form id="searchForm">
+          <div class="inputs">
+            <input
+              type="text"
+              id="keyword"
+              placeholder="Role (e.g. Developer)"
+              required
+            />
+            <input
+              type="text"
+              id="location"
+              placeholder="Location (e.g. New York)"
+            />
+          </div>
+          <button id="searchbtn" type="submit">
+            <i class="fa-solid fa-magnifying-glass"></i> Search
+          </button>
+        </form>
+
+        <button id="viewSaved">
+          <i class="fa-solid fa-eye"></i> View Saved Listings
+        </button>
+
+        <div id="jobs"></div>
+        <button id="loadMore" style="display: none">Load More</button>
+        <div id="savedJobs" style="display: none"></div>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
